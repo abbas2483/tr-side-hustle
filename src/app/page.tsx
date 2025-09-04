@@ -123,7 +123,7 @@ export default function HomePage() {
 
       <Section id="disclaimer" className="pb-24">
         <p className="mx-auto max-w-4xl text-center text-[10px] leading-relaxed text-slate-500 sm:text-xs">
-          DISCLAIMER: Trading involves risks, Results are not guaranteed. Past performance is not indicate of future outcomes. Do it on your own risk, I'm not responsible for your loss. 18+ Only
+          DISCLAIMER: Trading involves risks, Results are not guaranteed. Past performance is not indicate of future outcomes. Do it on your own risk, I&apos;m not responsible for your loss. 18+ Only
         </p>
       </Section>
 
